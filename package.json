@@ -55,7 +55,7 @@
     "qunit": "^3.0.0",
     "rollup": "^4.40.0",
     "rollup-plugin-terser": "^7.0.2",
-    "sass": "^1.39.2",
+    "sass": "^2.1.0",
     "yargs": "^18.0.0"
   },
   "browserslist": "> 2%, not dead",
